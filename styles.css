@@ -1,0 +1,331 @@
+/* Sentinel E-Waste Solutions — Custom Stylesheet */
+
+:root {
+  --bg-navy: #0B192C;
+  --bg-slate: #112240;
+  --accent-cyan: #22D3EE;
+  --accent-green: #10B981;
+  --text-white: #FFFFFF;
+  --text-muted: #94A3B8;
+  --border-subtle: rgba(148, 163, 184, 0.15);
+  --range-progress: 23.469%;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-navy);
+  color: var(--text-white);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-navy);
+  color: var(--text-white);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sticky navbar anchor offset */
+section[id],
+footer[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
+/* Enterprise subtle technical grid background */
+.bg-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Ambient Hero / Section Radial Glow */
+.hero-glow {
+  background:
+    radial-gradient(60% 50% at 75% 25%, rgba(34, 211, 238, 0.12) 0%, rgba(34, 211, 238, 0) 70%),
+    radial-gradient(50% 45% at 20% 80%, rgba(16, 185, 129, 0.09) 0%, rgba(16, 185, 129, 0) 70%);
+}
+
+/* Seamless Logo Blending against #0B192C */
+.logo-nav-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #0B192C;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.logo-nav-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translateY(21%) scale(2.8);
+  mix-blend-mode: lighten;
+  mask-image: radial-gradient(circle, #000 72%, transparent 100%);
+  -webkit-mask-image: radial-gradient(circle, #000 72%, transparent 100%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.logo-footer-wrap {
+  width: 112px;
+  height: 112px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #0B192C;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.logo-footer-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.42) translateY(3%);
+  mix-blend-mode: lighten;
+  mask-image: radial-gradient(circle, #000 68%, transparent 98%);
+  -webkit-mask-image: radial-gradient(circle, #000 68%, transparent 98%);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Crisp 1px surface borders & Bento Card Glow */
+.sentinel-card {
+  background-color: var(--bg-slate);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sentinel-card:hover {
+  border-color: rgba(34, 211, 238, 0.4);
+  box-shadow: 0 12px 36px -12px rgba(34, 211, 238, 0.14);
+  transform: translateY(-2px);
+}
+
+.sentinel-card-green:hover {
+  border-color: rgba(16, 185, 129, 0.45);
+  box-shadow: 0 12px 36px -12px rgba(16, 185, 129, 0.15);
+}
+
+/* Active nav link indicator */
+.nav-link {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-green));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s ease;
+  border-radius: 9999px;
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: #FFFFFF;
+}
+
+/* Custom Range Slider */
+.sentinel-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-cyan) 0%,
+    var(--accent-green) var(--range-progress),
+    rgba(148, 163, 184, 0.2) var(--range-progress),
+    rgba(148, 163, 184, 0.2) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.sentinel-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0B192C;
+  border: 3px solid var(--accent-cyan);
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.18), 0 4px 12px rgba(0, 0, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sentinel-range::-webkit-slider-thumb:hover,
+.sentinel-range::-webkit-slider-thumb:active {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.28), 0 4px 14px rgba(0, 0, 0, 0.55);
+}
+
+.sentinel-range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0B192C;
+  border: 3px solid var(--accent-cyan);
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.18), 0 4px 12px rgba(0, 0, 0, 0.45);
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sentinel-range::-moz-range-track {
+  height: 10px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+/* Custom Checkbox Styling */
+.sentinel-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 0.3rem;
+  border: 1.5px solid rgba(148, 163, 184, 0.4);
+  background-color: #0B192C;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.sentinel-checkbox::before {
+  content: "";
+  width: 0.6rem;
+  height: 0.6rem;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+  transform: scale(0);
+  transition: transform 0.14s ease-in-out;
+  background-color: #0B192C;
+}
+
+.sentinel-checkbox:checked {
+  background-color: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+}
+
+.sentinel-checkbox:checked::before {
+  transform: scale(1);
+}
+
+/* Scroll Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Comparison Matrix Highlighted Sentinel Column */
+.sentinel-col-highlight {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.1) 0%, rgba(16, 185, 129, 0.05) 100%);
+  border-left: 1px solid rgba(34, 211, 238, 0.38);
+  border-right: 1px solid rgba(34, 211, 238, 0.38);
+}
+
+.sentinel-col-header {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.18) 0%, rgba(34, 211, 238, 0.08) 100%);
+  border-top: 2px solid var(--accent-cyan);
+  border-left: 1px solid rgba(34, 211, 238, 0.38);
+  border-right: 1px solid rgba(34, 211, 238, 0.38);
+}
+
+.sentinel-col-footer {
+  border-bottom: 1px solid rgba(34, 211, 238, 0.38);
+}
+
+/* Confirmation Modal Animation */
+.modal-backdrop {
+  background-color: rgba(6, 14, 26, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: opacity 0.22s ease;
+}
+
+.modal-panel {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+}
+
+.modal-open .modal-panel {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+/* Field input highlight pulse when locked from calculator */
+@keyframes quotePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(34, 211, 238, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0);
+  }
+}
+
+.quote-locked-pulse {
+  animation: quotePulse 1.1s ease-out 2;
+  border-color: var(--accent-cyan) !important;
+}
+
+/* Subtle scrollbar for table & page */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B192C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.45);
+}

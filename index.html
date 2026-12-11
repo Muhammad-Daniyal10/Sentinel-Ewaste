@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentinel E-Waste Solutions | Certified IT Asset Disposition — Lahore, Pakistan</title>
+  <meta
+    name="description"
+    content="Certified physical SSD & HDD shredding, 1080p video-audited Certificates of Destruction, Punjab EPA-compliant e-waste recycling, and 15% value-recovery cash-back for Lahore enterprises."
+  />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpeg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B192C',
+            slateSurface: '#112240',
+            cyberCyan: '#22D3EE',
+            ecoGreen: '#10B981',
+            slateMuted: '#94A3B8',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <!-- App Script -->
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-navy text-white antialiased selection:bg-cyberCyan/25 selection:text-white">
+
+  <!-- =========================================================
+       1. STICKY NAVIGATION BAR (#0B192C)
+  ========================================================== -->
+  <header class="sticky top-0 z-50 bg-[#0B192C]/95 backdrop-blur-md border-b border-slate-400/15">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Primary Navigation">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Lockup -->
+        <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
+          <div class="logo-nav-wrap ring-1 ring-slate-400/10 group-hover:ring-cyberCyan/40 transition-all">
+            <img
+              src="assets/logo.jpeg"
+              alt="Sentinel E-Waste Solutions Emblem"
+              class="logo-nav-img"
+              width="44"
+              height="44"
+            />
+          </div>
+          <div class="flex flex-col leading-none">
+            <span class="text-xl font-extrabold tracking-tight text-white">Sentinel</span>
+            <span class="font-mono text-[10px] tracking-[0.2em] text-cyberCyan uppercase mt-0.5">
+              E-Waste Solutions
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-slateMuted">
+          <a href="#the-risk" class="nav-link hover:text-white py-1">The Risk</a>
+          <a href="#services" class="nav-link hover:text-white py-1">Services</a>
+          <a href="#how-it-works" class="nav-link hover:text-white py-1">How It Works</a>
+          <a href="#calculator" class="nav-link hover:text-white py-1">Value Calculator</a>
+          <a href="#why-us" class="nav-link hover:text-white py-1">Why Us</a>
+        </div>
+
+        <!-- Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#book-pickup"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-cyberCyan text-navy font-semibold text-sm hover:bg-cyan-300 transition-all shadow-[0_0_24px_rgba(34,211,238,0.28)]"
+          >
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Book a Corporate Pickup</span>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg bg-slateSurface border border-slate-400/15 text-slateMuted hover:text-white hover:border-cyberCyan/40 transition-colors"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <i data-lucide="menu" class="w-5 h-5" id="menu-icon-open"></i>
+            <i data-lucide="x" class="w-5 h-5 hidden" id="menu-icon-close"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-6 pt-2 border-t border-slate-400/15 space-y-1">
+        <a href="#the-risk" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slateMuted hover:text-white hover:bg-slateSurface">The Risk</a>
+        <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slateMuted hover:text-white hover:bg-slateSurface">Services</a>
+        <a href="#how-it-works" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slateMuted hover:text-white hover:bg-slateSurface">How It Works</a>
+        <a href="#calculator" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slateMuted hover:text-white hover:bg-slateSurface">Value Calculator</a>
+        <a href="#why-us" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slateMuted hover:text-white hover:bg-slateSurface">Why Us</a>
+        <div class="pt-3">
+          <a
+            href="#book-pickup"
+            class="mobile-nav-link flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-cyberCyan text-navy font-semibold text-sm"
+          >
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Book a Corporate Pickup</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION
+    ========================================================== -->
+    <section id="hero" class="relative overflow-hidden bg-cyber-grid hero-glow pt-14 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-400/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 min-w-0 space-y-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slateSurface/90 border border-cyberCyan/30 text-cyberCyan font-mono text-[10px] sm:text-xs tracking-normal sm:tracking-wider uppercase max-w-full">
+              <span class="w-2 h-2 rounded-full bg-ecoGreen animate-pulse shrink-0"></span>
+              <span class="truncate sm:overflow-visible">CERTIFIED IT ASSET DISPOSITION • LAHORE, PAKISTAN</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] text-white">
+              Zero Data Risk.
+              <span class="block text-transparent bg-clip-text bg-gradient-to-r from-cyberCyan to-ecoGreen mt-1">
+                Zero E-Waste.
+              </span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slateMuted leading-relaxed max-w-xl">
+              Certified physical SSD &amp; HDD shredding for Lahore’s software houses, BPOs, and enterprises. We destroy the data. You recover the value.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+              <a
+                href="#book-pickup"
+                class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-xl bg-cyberCyan text-navy font-bold text-sm whitespace-nowrap hover:bg-cyan-300 transition-all shadow-[0_0_30px_rgba(34,211,238,0.28)]"
+              >
+                <i data-lucide="truck" class="w-4 h-4 shrink-0"></i>
+                <span>Book a Corporate Pickup</span>
+              </a>
+              <a
+                href="#calculator"
+                class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-xl bg-slateSurface border border-slate-400/25 text-white font-semibold text-sm whitespace-nowrap hover:border-ecoGreen/60 hover:bg-slateSurface/80 transition-all"
+              >
+                <i data-lucide="calculator" class="w-4 h-4 text-ecoGreen shrink-0"></i>
+                <span>Estimate Your 15% Cash-Back</span>
+              </a>
+            </div>
+
+            <!-- Enterprise Verification Strip -->
+            <div class="pt-4 border-t border-slate-400/15 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-lg">
+              <div>
+                <p class="font-mono text-xs text-slateMuted uppercase">Standard</p>
+                <p class="text-sm font-semibold text-white mt-0.5">DIN 66399 / NIST</p>
+              </div>
+              <div>
+                <p class="font-mono text-xs text-slateMuted uppercase">Pricing From</p>
+                <p class="text-sm font-semibold text-cyberCyan mt-0.5">PKR 550 / Drive</p>
+              </div>
+              <div>
+                <p class="font-mono text-xs text-slateMuted uppercase">Turnaround</p>
+                <p class="text-sm font-semibold text-ecoGreen mt-0.5">7 Business Days</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual: Verified Server Room Photo + Trust Metrics -->
+          <div class="lg:col-span-6 min-w-0">
+            <div class="relative rounded-2xl overflow-hidden border border-slate-400/20 bg-slateSurface shadow-2xl">
+              <div class="aspect-[4/3] sm:aspect-[16/12] relative">
+                <img
+                  src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=85"
+                  alt="Enterprise server room data center racks secured by Sentinel E-Waste Solutions"
+                  class="w-full h-full object-cover object-center"
+                />
+                <!-- Deep Navy Gradient Overlay -->
+                <div class="absolute inset-0 bg-gradient-to-tr from-[#0B192C] via-[#0B192C]/65 to-[#0B192C]/25"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B192C] via-transparent to-transparent"></div>
+              </div>
+
+              <!-- Top Status Pill -->
+              <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#0B192C]/85 backdrop-blur-md border border-slate-400/20 text-xs font-mono text-slate-200">
+                  <i data-lucide="lock" class="w-3.5 h-3.5 text-cyberCyan"></i>
+                  <span>CHAIN OF CUSTODY: LOCKED</span>
+                </div>
+                <div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0B192C]/85 backdrop-blur-md border border-ecoGreen/30 text-xs font-mono text-ecoGreen">
+                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                  <span>LAHORE HUB ACTIVE</span>
+                </div>
+              </div>
+
+              <!-- 4 Floating Trust Metric Cards -->
+              <div class="p-4 sm:p-5 bg-[#0B192C]/90 backdrop-blur-md border-t border-slate-400/15">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-3 p-3 rounded-xl bg-slateSurface/90 border border-slate-400/15">
+                    <div class="w-9 h-9 rounded-lg bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center shrink-0">
+                      <i data-lucide="cpu" class="w-4 h-4 text-cyberCyan"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-white">2mm Particle Shredding</p>
+                      <p class="text-[11px] font-mono text-slateMuted">Twin-shaft SSD &amp; HDD</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-3 p-3 rounded-xl bg-slateSurface/90 border border-slate-400/15">
+                    <div class="w-9 h-9 rounded-lg bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center shrink-0">
+                      <i data-lucide="video" class="w-4 h-4 text-cyberCyan"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-white">1080p Video Audit</p>
+                      <p class="text-[11px] font-mono text-slateMuted">Serialized drive logging</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-3 p-3 rounded-xl bg-slateSurface/90 border border-slate-400/15">
+                    <div class="w-9 h-9 rounded-lg bg-ecoGreen/10 border border-ecoGreen/25 flex items-center justify-center shrink-0">
+                      <i data-lucide="banknote" class="w-4 h-4 text-ecoGreen"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-white">15% Value-Recovery Rebate</p>
+                      <p class="text-[11px] font-mono text-slateMuted">Clean hardware cash-back</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-3 p-3 rounded-xl bg-slateSurface/90 border border-slate-400/15">
+                    <div class="w-9 h-9 rounded-lg bg-ecoGreen/10 border border-ecoGreen/25 flex items-center justify-center shrink-0">
+                      <i data-lucide="leaf" class="w-4 h-4 text-ecoGreen"></i>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-white">Punjab EPA Compliant</p>
+                      <p class="text-[11px] font-mono text-slateMuted">Zero toxic landfill waste</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. THE HIDDEN RISK SECTION ("Why Deleting & Punching Fails")
+    ========================================================== -->
+    <section id="the-risk" class="py-20 lg:py-28 border-b border-slate-400/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header + Hardware Macro Banner -->
+        <div class="grid lg:grid-cols-12 gap-10 items-center mb-14 reveal">
+          <div class="lg:col-span-6 min-w-0 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-500/10 border border-rose-400/25 text-rose-300 font-mono text-xs uppercase tracking-wider">
+              <i data-lucide="alert-triangle" class="w-3.5 h-3.5"></i>
+              <span>The Hidden Liability</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+              Why Deleting &amp; Punching Fails
+            </h2>
+            <p class="text-slateMuted text-base sm:text-lg leading-relaxed">
+              Every week, retired enterprise laptops, servers, and NVMe drives end up at informal scrap markets in
+              <span class="text-white font-medium">Hafeez Center</span> or
+              <span class="text-white font-medium">Hall Road</span>. Relying on quick software wipes, hammer/hydraulic punching, or unverified scrap buyers exposes your software house or BPO to catastrophic GDPR penalties, NDA breaches, and international client contract termination.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 min-w-0">
+            <div class="relative rounded-2xl overflow-hidden border border-slate-400/15 bg-slateSurface">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=85"
+                alt="Macro close-up of solid state drive circuit board and flash memory chips"
+                class="absolute inset-0 w-full h-full object-cover object-center"
+              />
+              <div class="absolute inset-0 bg-gradient-to-r from-[#0B192C]/95 via-[#0B192C]/70 to-[#0B192C]/40"></div>
+              <div class="relative z-10 p-6 min-h-[15rem] sm:min-h-[17rem] flex flex-col justify-between gap-6">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded bg-[#0B192C]/85 border border-cyberCyan/30 font-mono text-[11px] text-cyberCyan">
+                    NVMe / M.2 NAND FLASH
+                  </span>
+                  <span class="px-2.5 py-1 rounded bg-[#0B192C]/85 border border-slate-400/20 font-mono text-[11px] text-slate-200">
+                    HIGH-DENSITY CHIPS
+                  </span>
+                </div>
+                <div class="max-w-md">
+                  <p class="font-mono text-xs uppercase tracking-wider text-cyberCyan mb-1">
+                    Forensic Vulnerability Window
+                  </p>
+                  <p class="text-sm sm:text-base font-semibold text-white">
+                    A single surviving NAND memory die on a punched SSD can still yield gigabytes of client source code and credentials.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Risk Cards -->
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <!-- Card 1 -->
+          <article class="sentinel-card rounded-2xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center mb-6">
+                <i data-lucide="file-warning" class="w-6 h-6 text-cyberCyan"></i>
+              </div>
+              <p class="font-mono text-xs text-cyberCyan uppercase tracking-wider mb-2">Risk 01 • Logical Wipe Myth</p>
+              <h3 class="text-xl font-bold text-white mb-3">Software Formatting Fails</h3>
+              <p class="text-slateMuted text-sm leading-relaxed">
+                Deleted files remain recoverable with forensic tools. OS quick-formats only unlink directory pointers while SSD wear-leveling reserves hidden blocks untouched.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-400/15 flex items-center justify-between text-xs font-mono text-slateMuted">
+              <span>Forensic Exposure</span>
+              <span class="text-rose-300">CRITICAL</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="sentinel-card rounded-2xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center mb-6">
+                <i data-lucide="hard-drive" class="w-6 h-6 text-cyberCyan"></i>
+              </div>
+              <p class="font-mono text-xs text-cyberCyan uppercase tracking-wider mb-2">Risk 02 • Partial Hardware Damage</p>
+              <h3 class="text-xl font-bold text-white mb-3">Hydraulic Punchers Miss SSD Chips</h3>
+              <p class="text-slateMuted text-sm leading-relaxed">
+                Modern NVMe/M.2 SSDs store data across dozens of flash chips; a single spike leaves surviving chips readable via direct chip-off extraction.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-400/15 flex items-center justify-between text-xs font-mono text-slateMuted">
+              <span>Chip-Off Risk</span>
+              <span class="text-rose-300">UNCOMPLIANT</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="sentinel-card rounded-2xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center mb-6">
+                <i data-lucide="shield-alert" class="w-6 h-6 text-cyberCyan"></i>
+              </div>
+              <p class="font-mono text-xs text-cyberCyan uppercase tracking-wider mb-2">Risk 03 • Unaudited Disposal</p>
+              <h3 class="text-xl font-bold text-white mb-3">Informal Scrap Dealers = Zero Compliance</h3>
+              <p class="text-slateMuted text-sm leading-relaxed">
+                Selling to <em class="text-white not-italic font-medium">kabaariwalas</em> provides no audit trail, no Certificate of Destruction, and violates environmental disposal laws and GDPR vendor obligations.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-400/15 flex items-center justify-between text-xs font-mono text-slateMuted">
+              <span>Audit Trail</span>
+              <span class="text-rose-300">NONE</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. CORE SERVICES (4 CLEAN BENTO CARDS)
+    ========================================================== -->
+    <section id="services" class="py-20 lg:py-28 border-b border-slate-400/15 bg-[#0A1628]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyberCyan/10 border border-cyberCyan/25 text-cyberCyan font-mono text-xs uppercase tracking-wider mb-4">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>Enterprise ITAD Capabilities</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+            Core Services Built for Security &amp; ESG Audits
+          </h2>
+          <p class="text-slateMuted text-base sm:text-lg mt-4 leading-relaxed">
+            End-to-end physical destruction, verifiable audit evidence, and circular component value recovery under one SLA.
+          </p>
+        </div>
+
+        <!-- 4 Bento Cards -->
+        <div class="grid md:grid-cols-2 gap-6 reveal">
+          <!-- Bento 1 -->
+          <article class="sentinel-card rounded-2xl p-8 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-cyberCyan/10 border border-cyberCyan/30 flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-6 h-6 text-cyberCyan"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-cyberCyan/10 border border-cyberCyan/25 font-mono text-xs text-cyberCyan">
+                From PKR 550 / Drive
+              </span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">
+              2mm Physical SSD &amp; HDD Shredding
+            </h3>
+            <p class="text-slateMuted leading-relaxed mb-6">
+              Industrial twin-shaft destruction reducing drives to 2mm unrecoverable micro-particles (from PKR 550/drive), pulverizing every NAND flash chip and magnetic platter simultaneously.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">NVMe / M.2 / SATA</span>
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">Enterprise SAS &amp; LTO</span>
+            </div>
+          </article>
+
+          <!-- Bento 2 -->
+          <article class="sentinel-card rounded-2xl p-8 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-cyberCyan/10 border border-cyberCyan/30 flex items-center justify-center">
+                <i data-lucide="file-check-2" class="w-6 h-6 text-cyberCyan"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-slate-400/10 border border-slate-400/20 font-mono text-xs text-slate-200">
+                1080p Proof + Serial Log
+              </span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">
+              Audit-Ready Certificates of Destruction
+            </h3>
+            <p class="text-slateMuted leading-relaxed mb-6">
+              Serialized asset logs + 1080p video proof built for GDPR, ISO, and international client security audits. Every drive barcode is matched to its destruction clip.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">ISO 27001 Ready</span>
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">SOC 2 &amp; GDPR</span>
+            </div>
+          </article>
+
+          <!-- Bento 3 -->
+          <article class="sentinel-card sentinel-card-green rounded-2xl p-8 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-ecoGreen/10 border border-ecoGreen/30 flex items-center justify-center">
+                <i data-lucide="coins" class="w-6 h-6 text-ecoGreen"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-ecoGreen/10 border border-ecoGreen/25 font-mono text-xs text-ecoGreen">
+                15% Client Rebate
+              </span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">
+              15% Value-Recovery Cash-Back
+            </h3>
+            <p class="text-slateMuted leading-relaxed mb-6">
+              Clean, non-storage components (RAM, CPUs, power supplies) are safely harvested and resold, returning 15% of recovered component value straight back to your company.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">Zero Data-Bearing Resale</span>
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">Offsets ITAD Cost</span>
+            </div>
+          </article>
+
+          <!-- Bento 4 -->
+          <article class="sentinel-card sentinel-card-green rounded-2xl p-8 relative overflow-hidden">
+            <div class="flex items-start justify-between gap-4 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-ecoGreen/10 border border-ecoGreen/30 flex items-center justify-center">
+                <i data-lucide="recycle" class="w-6 h-6 text-ecoGreen"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-ecoGreen/10 border border-ecoGreen/25 font-mono text-xs text-ecoGreen">
+                Punjab EPA Compliant
+              </span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-3">
+              Punjab EPA-Compliant Recycling
+            </h3>
+            <p class="text-slateMuted leading-relaxed mb-6">
+              Zero toxic landfill dumping; full environmental compliance documentation for corporate ESG reporting. Heavy metals, PCBs, and plastics enter certified downstream recovery streams.
+            </p>
+            <div class="flex flex-wrap gap-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">ESG Impact Report</span>
+              <span class="px-2.5 py-1 rounded bg-[#0B192C] border border-slate-400/15">Zero Acid-Bath Dumping</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE VALUE-RECOVERY & COST ESTIMATOR
+    ========================================================== -->
+    <section id="calculator" class="py-20 lg:py-28 border-b border-slate-400/15 hero-glow">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-ecoGreen/10 border border-ecoGreen/25 text-ecoGreen font-mono text-xs uppercase tracking-wider mb-4">
+            <i data-lucide="calculator" class="w-3.5 h-3.5"></i>
+            <span>Interactive ITAD Estimator</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+            Value-Recovery &amp; Cost Estimator
+          </h2>
+          <p class="text-slateMuted text-base sm:text-lg mt-3">
+            Calculate your certified shredding investment, recoverable component sets, and 15% corporate cash-back rebate in PKR.
+          </p>
+        </div>
+
+        <div class="sentinel-card rounded-3xl p-6 sm:p-10 lg:p-12 reveal">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Controls -->
+            <div class="lg:col-span-6 min-w-0 space-y-7">
+              <div class="flex flex-wrap items-center justify-between gap-4">
+                <div>
+                  <label for="drives-input" class="block text-sm font-semibold text-white">
+                    Retired IT Assets / Storage Drives
+                  </label>
+                  <p class="text-xs text-slateMuted mt-1">Slide or enter volume between 20 and 1,000 units</p>
+                </div>
+                <div class="flex items-center gap-2 bg-[#0B192C] border border-slate-400/25 rounded-xl px-3.5 py-2 focus-within:border-cyberCyan">
+                  <input
+                    id="drives-input"
+                    type="number"
+                    min="20"
+                    max="1000"
+                    value="250"
+                    aria-label="Number of retired drives"
+                    class="w-20 bg-transparent text-right font-mono text-xl font-bold text-cyberCyan focus:outline-none"
+                  />
+                  <span class="font-mono text-xs text-slateMuted uppercase">Units</span>
+                </div>
+              </div>
+
+              <!-- Range Slider -->
+              <div class="space-y-3">
+                <input
+                  id="drives-slider"
+                  type="range"
+                  min="20"
+                  max="1000"
+                  step="1"
+                  value="250"
+                  aria-label="Drive volume slider"
+                  class="sentinel-range"
+                />
+                <div class="flex justify-between font-mono text-xs text-slateMuted">
+                  <span>20 drives</span>
+                  <span>250 drives</span>
+                  <span>500 drives</span>
+                  <span>1,000 drives</span>
+                </div>
+              </div>
+
+              <!-- Quick Presets -->
+              <div>
+                <p class="font-mono text-xs text-slateMuted uppercase tracking-wider mb-3">Quick Enterprise Batches</p>
+                <div class="flex flex-wrap gap-2.5">
+                  <button
+                    type="button"
+                    data-preset="50"
+                    class="preset-btn px-3.5 py-2 rounded-lg bg-[#0B192C] border border-slate-400/20 font-mono text-xs text-slateMuted hover:text-white hover:border-cyberCyan/50 transition-colors"
+                  >
+                    50 Units (Startup)
+                  </button>
+                  <button
+                    type="button"
+                    data-preset="250"
+                    class="preset-btn px-3.5 py-2 rounded-lg bg-[#0B192C] border border-cyberCyan/50 font-mono text-xs text-cyberCyan transition-colors"
+                  >
+                    250 Units (Mid-Size BPO)
+                  </button>
+                  <button
+                    type="button"
+                    data-preset="500"
+                    class="preset-btn px-3.5 py-2 rounded-lg bg-[#0B192C] border border-slate-400/20 font-mono text-xs text-slateMuted hover:text-white hover:border-cyberCyan/50 transition-colors"
+                  >
+                    500 Units (Software House)
+                  </button>
+                  <button
+                    type="button"
+                    data-preset="1000"
+                    class="preset-btn px-3.5 py-2 rounded-lg bg-[#0B192C] border border-slate-400/20 font-mono text-xs text-slateMuted hover:text-white hover:border-cyberCyan/50 transition-colors"
+                  >
+                    1,000 Units (Enterprise)
+                  </button>
+                </div>
+              </div>
+
+              <!-- Formula Transparency Note -->
+              <div class="p-4 rounded-xl bg-[#0B192C]/80 border border-slate-400/15 flex items-start gap-3">
+                <i data-lucide="info" class="w-4 h-4 text-cyberCyan shrink-0 mt-0.5"></i>
+                <p class="text-xs text-slateMuted leading-relaxed">
+                  Estimate models <span class="text-white font-mono">PKR 550/drive</span> shredding and assumes <span class="text-white font-mono">15%</span> of retired units yield clean non-storage component sets (RAM, CPU, PSU) valued at <span class="text-white font-mono">PKR 12,000/set</span>, returning a <span class="text-ecoGreen font-mono">15%</span> client rebate.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Dynamic Metrics Display -->
+            <div class="lg:col-span-6 min-w-0 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <!-- Destruction Service Cost -->
+                <div class="p-5 rounded-2xl bg-[#0B192C] border border-slate-400/15">
+                  <div class="flex items-center justify-between text-xs font-mono text-slateMuted mb-2">
+                    <span>DESTRUCTION SERVICE COST</span>
+                    <i data-lucide="shield" class="w-4 h-4 text-cyberCyan"></i>
+                  </div>
+                  <p id="calc-service-cost" class="font-mono text-2xl sm:text-3xl font-bold text-white">
+                    PKR 137,500
+                  </p>
+                  <p id="calc-rate-note" class="text-xs text-slateMuted mt-1.5 font-mono">
+                    250 drives x PKR 550
+                  </p>
+                </div>
+
+                <!-- Estimated Salvageable Component Sets -->
+                <div class="p-5 rounded-2xl bg-[#0B192C] border border-slate-400/15">
+                  <div class="flex items-center justify-between text-xs font-mono text-slateMuted mb-2">
+                    <span>SALVAGEABLE COMPONENT SETS</span>
+                    <i data-lucide="cpu" class="w-4 h-4 text-cyberCyan"></i>
+                  </div>
+                  <p id="calc-salvage-sets" class="font-mono text-2xl sm:text-3xl font-bold text-cyberCyan">
+                    38 Sets
+                  </p>
+                  <p class="text-xs text-slateMuted mt-1.5 font-mono">
+                    15% of volume (RAM, CPU, PSU)
+                  </p>
+                </div>
+
+                <!-- Estimated 15% Client Cash-Back Rebate -->
+                <div class="p-5 rounded-2xl bg-[#0B192C] border border-ecoGreen/35 sm:col-span-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                  <div>
+                    <div class="flex items-center gap-2 text-xs font-mono text-ecoGreen mb-1">
+                      <i data-lucide="banknote" class="w-4 h-4"></i>
+                      <span>ESTIMATED 15% CLIENT CASH-BACK REBATE</span>
+                    </div>
+                    <p class="text-xs text-slateMuted">Credited directly within 7 business days of processing</p>
+                  </div>
+                  <p id="calc-cashback" class="font-mono text-2xl sm:text-3xl font-extrabold text-ecoGreen whitespace-nowrap shrink-0">
+                    - PKR 68,400
+                  </p>
+                </div>
+              </div>
+
+              <!-- Net Effective Cost & Compliance Status -->
+              <div class="p-6 rounded-2xl bg-gradient-to-br from-[#0B192C] to-[#13294B] border border-cyberCyan/35 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+                  <div>
+                    <p class="font-mono text-xs text-cyberCyan uppercase tracking-wider">Net Effective Cost</p>
+                    <p id="calc-net-cost" class="font-mono text-3xl sm:text-4xl font-extrabold text-white mt-1">
+                      PKR 69,100
+                    </p>
+                  </div>
+                  <div class="sm:text-right">
+                    <span id="calc-savings-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ecoGreen/15 border border-ecoGreen/35 font-mono text-xs font-semibold text-ecoGreen">
+                      49.7% Cost Offset
+                    </span>
+                    <p id="calc-effective-per-drive" class="font-mono text-xs text-slateMuted mt-1.5">
+                      Effective: PKR 276 / drive
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pt-3 border-t border-slate-400/15 flex flex-wrap items-center justify-between gap-3">
+                  <div class="inline-flex items-center gap-2 text-xs font-mono text-slate-200">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-ecoGreen"></i>
+                    <span>Compliance Status: <strong class="text-ecoGreen font-semibold">GDPR &amp; Punjab EPA Audit-Ready</strong></span>
+                  </div>
+                </div>
+
+                <button
+                  id="lock-quote-btn"
+                  type="button"
+                  class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-cyberCyan text-navy font-bold text-sm sm:text-base hover:bg-cyan-300 transition-all shadow-[0_0_25px_rgba(34,211,238,0.22)]"
+                >
+                  <i data-lucide="lock" class="w-4 h-4"></i>
+                  <span>Lock In This Quote</span>
+                  <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 4-STEP CHAIN OF CUSTODY ("How It Works")
+    ========================================================== -->
+    <section id="how-it-works" class="py-20 lg:py-28 border-b border-slate-400/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyberCyan/10 border border-cyberCyan/25 text-cyberCyan font-mono text-xs uppercase tracking-wider mb-4">
+              <i data-lucide="route" class="w-3.5 h-3.5"></i>
+              <span>Zero-Gap Chain of Custody</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+              How It Works: 4-Step Audited Workflow
+            </h2>
+          </div>
+          <p class="text-slateMuted text-sm sm:text-base max-w-md">
+            Every asset is tracked by barcode from your Lahore office floor to final 2mm shredding and EPA-compliant material recovery.
+          </p>
+        </div>
+
+        <!-- Verified Stock Photo Banner -->
+        <div class="relative rounded-2xl overflow-hidden border border-slate-400/20 bg-slateSurface mb-12 reveal">
+          <img
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=85"
+            alt="Secure enterprise IT asset disposition logistics and sorting facility"
+            class="absolute inset-0 w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0B192C]/95 via-[#0B192C]/75 to-[#0B192C]/45"></div>
+          <div class="relative z-10 p-6 sm:p-10 min-h-[16rem] sm:min-h-[18rem] flex flex-col justify-between gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-lg bg-[#0B192C]/85 backdrop-blur-md border border-slate-400/20 font-mono text-xs text-cyberCyan">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              <span>KOT LAKHPAT PROCESSING HUB • LAHORE</span>
+            </div>
+            <div class="grid sm:grid-cols-3 gap-4 max-w-3xl">
+              <div class="p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md border border-slate-400/15">
+                <p class="font-mono text-[11px] text-slateMuted uppercase">Collection</p>
+                <p class="text-sm font-semibold text-white mt-0.5">GPS-Tracked Fleet</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md border border-slate-400/15">
+                <p class="font-mono text-[11px] text-slateMuted uppercase">Logging</p>
+                <p class="text-sm font-semibold text-white mt-0.5">1080p Continuous Video</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md border border-slate-400/15">
+                <p class="font-mono text-[11px] text-slateMuted uppercase">Settlement</p>
+                <p class="text-sm font-semibold text-ecoGreen mt-0.5">7-Day Cert &amp; Rebate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horizontal 4-Step Timeline -->
+        <div class="relative reveal">
+          <!-- Connector Line (Desktop) -->
+          <div class="hidden lg:block absolute top-10 left-[12%] right-[12%] h-px bg-gradient-to-r from-cyberCyan/50 via-cyberCyan/30 to-ecoGreen/50" aria-hidden="true"></div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10">
+            <!-- Step 1 -->
+            <div class="sentinel-card rounded-2xl p-6 flex flex-col">
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] border border-cyberCyan/40 flex items-center justify-center font-mono text-base font-bold text-cyberCyan">
+                  01
+                </div>
+                <i data-lucide="truck" class="w-5 h-5 text-slateMuted"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5">Tamper-Proof Pickup</h3>
+              <p class="text-sm text-slateMuted leading-relaxed">
+                GPS-tracked vehicles and locked security bins collect hardware from your Lahore office (Arfa Tech Park, DHA, Gulberg, Kot Lakhpat).
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="sentinel-card rounded-2xl p-6 flex flex-col">
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] border border-cyberCyan/40 flex items-center justify-center font-mono text-base font-bold text-cyberCyan">
+                  02
+                </div>
+                <i data-lucide="video" class="w-5 h-5 text-slateMuted"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5">1080p Video-Audited Shredding</h3>
+              <p class="text-sm text-slateMuted leading-relaxed">
+                Every serial number is scanned and physically shredded to 2mm particles under continuous camera logging.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="sentinel-card sentinel-card-green rounded-2xl p-6 flex flex-col">
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] border border-ecoGreen/40 flex items-center justify-center font-mono text-base font-bold text-ecoGreen">
+                  03
+                </div>
+                <i data-lucide="recycle" class="w-5 h-5 text-slateMuted"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5">Component Recovery &amp; Eco-Processing</h3>
+              <p class="text-sm text-slateMuted leading-relaxed">
+                Non-data components are separated for remarketing while hazardous e-waste is processed under Punjab EPA guidelines.
+              </p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="sentinel-card sentinel-card-green rounded-2xl p-6 flex flex-col">
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-xl bg-[#0B192C] border border-ecoGreen/40 flex items-center justify-center font-mono text-base font-bold text-ecoGreen">
+                  04
+                </div>
+                <i data-lucide="award" class="w-5 h-5 text-slateMuted"></i>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5">Certificate &amp; Cash-Back Payout</h3>
+              <p class="text-sm text-slateMuted leading-relaxed">
+                Receive your legally binding Certificate of Destruction, audit video link, and 15% salvage rebate within 7 business days.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. COMPETITIVE COMPARISON MATRIX ("Why Sentinel")
+    ========================================================== -->
+    <section id="why-us" class="py-20 lg:py-28 border-b border-slate-400/15 bg-[#0A1628]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyberCyan/10 border border-cyberCyan/25 text-cyberCyan font-mono text-xs uppercase tracking-wider mb-4">
+            <i data-lucide="scale" class="w-3.5 h-3.5"></i>
+            <span>Competitive Matrix</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+            Why Sentinel Outperforms Every Alternative
+          </h2>
+          <p class="text-slateMuted text-base sm:text-lg mt-3">
+            Compare full-lifecycle certified ITAD against informal scrap markets, municipal haulers, and buying your own shredders.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-400/15 bg-slateSurface overflow-hidden reveal">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[780px] text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-400/15">
+                  <th class="py-5 px-6 text-xs font-mono uppercase tracking-wider text-slateMuted w-[28%]">
+                    Security &amp; Compliance Criteria
+                  </th>
+                  <th class="py-5 px-6 text-sm font-bold text-white sentinel-col-header w-[20%]">
+                    <div class="flex items-center gap-2">
+                      <i data-lucide="shield-check" class="w-4 h-4 text-cyberCyan shrink-0"></i>
+                      <span>Sentinel E-Waste Solutions</span>
+                    </div>
+                  </th>
+                  <th class="py-5 px-6 text-sm font-semibold text-slateMuted w-[18%]">
+                    Informal Used-Tech / Scrap Dealers
+                  </th>
+                  <th class="py-5 px-6 text-sm font-semibold text-slateMuted w-[17%]">
+                    General Waste Haulers
+                  </th>
+                  <th class="py-5 px-6 text-sm font-semibold text-slateMuted w-[17%]">
+                    Destruction Equipment Vendors
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-400/15 text-sm">
+                <!-- Row 1 -->
+                <tr>
+                  <td class="py-4 px-6 font-semibold text-white">Physical 2mm SSD Shredding</td>
+                  <td class="py-4 px-6 sentinel-col-highlight">
+                    <span class="inline-flex items-center gap-2 text-ecoGreen font-semibold">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                      <span>2mm Twin-Shaft</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Resold / Unwiped</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Dumped Intact</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-amber-300">
+                      <i data-lucide="minus-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Often Punch-Only</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <!-- Row 2 -->
+                <tr>
+                  <td class="py-4 px-6 font-semibold text-white">1080p Video Audit &amp; Certificate</td>
+                  <td class="py-4 px-6 sentinel-col-highlight">
+                    <span class="inline-flex items-center gap-2 text-ecoGreen font-semibold">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                      <span>Included Every Batch</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>No Paperwork</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>None</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>DIY Staff Burden</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <!-- Row 3 -->
+                <tr>
+                  <td class="py-4 px-6 font-semibold text-white">Turnkey Lahore Pickup (No CapEx Needed)</td>
+                  <td class="py-4 px-6 sentinel-col-highlight">
+                    <span class="inline-flex items-center gap-2 text-ecoGreen font-semibold">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                      <span>GPS Locked Pickup</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-amber-300">
+                      <i data-lucide="minus-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Unsecured Vans</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-amber-300">
+                      <i data-lucide="minus-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Open Bins</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>High Machine CapEx</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <!-- Row 4 -->
+                <tr>
+                  <td class="py-4 px-6 font-semibold text-white">15% Component Value Cash-Back</td>
+                  <td class="py-4 px-6 sentinel-col-highlight">
+                    <span class="inline-flex items-center gap-2 text-ecoGreen font-semibold">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                      <span>15% Rebate Guarantee</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-amber-300">
+                      <i data-lucide="minus-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Flat Scrap Pennies</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>PKR 0 Return</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>PKR 0 Return</span>
+                    </span>
+                  </td>
+                </tr>
+
+                <!-- Row 5 -->
+                <tr>
+                  <td class="py-4 px-6 font-semibold text-white">Punjab EPA &amp; GDPR Audit Readiness</td>
+                  <td class="py-4 px-6 sentinel-col-highlight sentinel-col-footer">
+                    <span class="inline-flex items-center gap-2 text-ecoGreen font-semibold">
+                      <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                      <span>Full Compliance Pack</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Violation Risk</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>Toxic Landfill</span>
+                    </span>
+                  </td>
+                  <td class="py-4 px-6 text-slateMuted">
+                    <span class="inline-flex items-center gap-2 text-rose-400">
+                      <i data-lucide="x-circle" class="w-4 h-4 shrink-0"></i>
+                      <span>No Disposal Filing</span>
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. BOOK A CORPORATE PICKUP (INTERACTIVE FORM)
+    ========================================================== -->
+    <section id="book-pickup" class="py-20 lg:py-28 border-b border-slate-400/15 hero-glow">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+          <!-- Left Assurance Info -->
+          <div class="lg:col-span-5 min-w-0 space-y-7 reveal">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyberCyan/10 border border-cyberCyan/25 text-cyberCyan font-mono text-xs uppercase tracking-wider mb-4">
+                <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+                <span>Schedule Lahore Dispatch</span>
+              </div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+                Book a Corporate Pickup
+              </h2>
+              <p class="text-slateMuted text-base sm:text-lg mt-4 leading-relaxed">
+                Reserve GPS-tracked collection bins for your software house, BPO, bank branch, or enterprise HQ. Receive your pickup slot and NDA paperwork within 4 business hours.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-xl bg-slateSurface border border-slate-400/15 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-cyberCyan"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-white">Same-Week Lahore Hub Dispatch</h3>
+                  <p class="text-xs text-slateMuted mt-1 leading-relaxed">
+                    Dedicated fleet coverage across Arfa Tech Park, Gulberg, DHA, Johar Town, and Kot Lakhpat Industrial Area.
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slateSurface border border-slate-400/15 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-ecoGreen/10 border border-ecoGreen/25 flex items-center justify-center shrink-0">
+                  <i data-lucide="file-signature" class="w-4 h-4 text-ecoGreen"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-white">Mutual NDA &amp; Manifest Signed On-Site</h3>
+                  <p class="text-xs text-slateMuted mt-1 leading-relaxed">
+                    Every bin is sealed with numbered tamper-evident tags before leaving your premises.
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slateSurface border border-slate-400/15 flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-cyberCyan/10 border border-cyberCyan/25 flex items-center justify-center shrink-0">
+                  <i data-lucide="headphones" class="w-4 h-4 text-cyberCyan"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-white">Direct Security Desk</h3>
+                  <p class="text-xs text-slateMuted mt-1 font-mono">
+                    security@sentinelewaste.pk • +92 42 3590 0000
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Form -->
+          <div class="lg:col-span-7 min-w-0 reveal">
+            <form
+              id="pickup-form"
+              novalidate
+              class="sentinel-card rounded-3xl p-6 sm:p-8 lg:p-10 space-y-6"
+            >
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-400/15">
+                <div>
+                  <h3 class="text-xl font-bold text-white">Pickup &amp; Destruction Request</h3>
+                  <p class="text-xs text-slateMuted mt-0.5">All fields below are required for chain-of-custody dispatch.</p>
+                </div>
+                <span
+                  id="quote-locked-pill"
+                  class="hidden items-center gap-1.5 px-3 py-1 rounded-full bg-cyberCyan/15 border border-cyberCyan/40 font-mono text-xs text-cyberCyan"
+                >
+                  <i data-lucide="lock" class="w-3 h-3"></i>
+                  <span>Locked from Value Calculator</span>
+                </span>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <!-- Company Name -->
+                <div>
+                  <label for="company-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Company Name
+                  </label>
+                  <input
+                    id="company-name"
+                    name="companyName"
+                    type="text"
+                    required
+                    placeholder="e.g., Systems &amp; Tech Lahore Pvt Ltd"
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm text-white placeholder:text-slate-500 focus:border-cyberCyan focus:outline-none transition-colors"
+                  />
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+
+                <!-- Contact Person -->
+                <div>
+                  <label for="contact-person" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Contact Person
+                  </label>
+                  <input
+                    id="contact-person"
+                    name="contactPerson"
+                    type="text"
+                    required
+                    placeholder="e.g., Hamza Tariq (IT Manager)"
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm text-white placeholder:text-slate-500 focus:border-cyberCyan focus:outline-none transition-colors"
+                  />
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+
+                <!-- Work Email -->
+                <div>
+                  <label for="work-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Work Email
+                  </label>
+                  <input
+                    id="work-email"
+                    name="workEmail"
+                    type="email"
+                    required
+                    placeholder="it-security@company.pk"
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm text-white placeholder:text-slate-500 focus:border-cyberCyan focus:outline-none transition-colors"
+                  />
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+
+                <!-- Phone / WhatsApp -->
+                <div>
+                  <label for="phone-number" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Phone / WhatsApp
+                  </label>
+                  <input
+                    id="phone-number"
+                    name="phoneNumber"
+                    type="tel"
+                    required
+                    placeholder="+92 300 1234567"
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm text-white placeholder:text-slate-500 focus:border-cyberCyan focus:outline-none transition-colors"
+                  />
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+
+                <!-- Lahore Hub Dropdown -->
+                <div>
+                  <label for="lahore-hub" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Lahore Hub Location
+                  </label>
+                  <select
+                    id="lahore-hub"
+                    name="lahoreHub"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm text-white focus:border-cyberCyan focus:outline-none transition-colors"
+                  >
+                    <option value="">Select Lahore Hub...</option>
+                    <option value="Arfa Software Technology Park">Arfa Software Technology Park</option>
+                    <option value="Gulberg">Gulberg</option>
+                    <option value="DHA">DHA</option>
+                    <option value="Johar Town">Johar Town</option>
+                    <option value="Kot Lakhpat Industrial Area">Kot Lakhpat Industrial Area</option>
+                    <option value="Other - Lahore">Other - Lahore</option>
+                  </select>
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+
+                <!-- Estimated Drives / Devices -->
+                <div>
+                  <label for="estimated-drives" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Estimated Drives / Devices
+                  </label>
+                  <input
+                    id="estimated-drives"
+                    name="estimatedDrives"
+                    type="number"
+                    min="1"
+                    required
+                    placeholder="e.g., 250"
+                    class="w-full px-4 py-3 rounded-xl bg-[#0B192C] border border-slate-400/20 text-sm font-mono text-white placeholder:text-slate-500 focus:border-cyberCyan focus:outline-none transition-colors"
+                  />
+                  <p class="error-msg hidden text-xs text-rose-400 mt-1.5"></p>
+                </div>
+              </div>
+
+              <!-- Service Needed Checkboxes -->
+              <div>
+                <span class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-3">
+                  Service Needed
+                </span>
+                <div class="grid sm:grid-cols-3 gap-3" id="services-group">
+                  <label class="flex items-start gap-3 p-3.5 rounded-xl bg-[#0B192C] border border-slate-400/20 hover:border-cyberCyan/40 cursor-pointer transition-colors">
+                    <input
+                      type="checkbox"
+                      name="services"
+                      value="Physical SSD/HDD Shredding"
+                      class="sentinel-checkbox mt-0.5"
+                      checked
+                    />
+                    <span class="text-xs font-medium text-slate-200 leading-snug">Physical SSD/HDD Shredding</span>
+                  </label>
+
+                  <label class="flex items-start gap-3 p-3.5 rounded-xl bg-[#0B192C] border border-slate-400/20 hover:border-ecoGreen/40 cursor-pointer transition-colors">
+                    <input
+                      type="checkbox"
+                      name="services"
+                      value="Bulk IT Retirement & 15% Cash-Back"
+                      class="sentinel-checkbox mt-0.5"
+                    />
+                    <span class="text-xs font-medium text-slate-200 leading-snug">Bulk IT Retirement &amp; 15% Cash-Back</span>
+                  </label>
+
+                  <label class="flex items-start gap-3 p-3.5 rounded-xl bg-[#0B192C] border border-slate-400/20 hover:border-cyberCyan/40 cursor-pointer transition-colors">
+                    <input
+                      type="checkbox"
+                      name="services"
+                      value="On-Site Security Audit"
+                      class="sentinel-checkbox mt-0.5"
+                    />
+                    <span class="text-xs font-medium text-slate-200 leading-snug">On-Site Security Audit</span>
+                  </label>
+                </div>
+                <p id="services-error" class="hidden text-xs text-rose-400 mt-1.5"></p>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="pt-2">
+                <button
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-cyberCyan text-navy font-bold text-base hover:bg-cyan-300 transition-all shadow-[0_0_30px_rgba(34,211,238,0.28)]"
+                >
+                  <i data-lucide="shield-check" class="w-5 h-5"></i>
+                  <span>Book a Corporate Pickup</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER (#0B192C)
+  ========================================================== -->
+  <footer id="footer" class="bg-[#0B192C] pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-slate-400/15">
+        <!-- Brand Column -->
+        <div class="md:col-span-5 min-w-0 space-y-4">
+          <div class="flex items-center gap-4">
+            <div class="logo-footer-wrap">
+              <img
+                src="assets/logo.jpeg"
+                alt="Sentinel E-Waste Solutions Logo"
+                class="logo-footer-img"
+                width="112"
+                height="112"
+              />
+            </div>
+            <div>
+              <p class="text-lg font-extrabold text-white tracking-tight">Sentinel E-Waste Solutions</p>
+              <p class="text-sm text-cyberCyan font-medium mt-1">Zero Data Risk. Zero E-Waste.</p>
+              <p class="text-xs text-slateMuted mt-2 max-w-xs leading-relaxed">
+                Certified physical SSD &amp; HDD destruction and Punjab EPA-compliant IT asset disposition in Lahore.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 min-w-0 space-y-3">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm text-slateMuted">
+            <li><a href="#the-risk" class="hover:text-cyberCyan transition-colors">The Risk</a></li>
+            <li><a href="#services" class="hover:text-cyberCyan transition-colors">Core Services</a></li>
+            <li><a href="#how-it-works" class="hover:text-cyberCyan transition-colors">How It Works</a></li>
+            <li><a href="#calculator" class="hover:text-cyberCyan transition-colors">Value Calculator</a></li>
+            <li><a href="#why-us" class="hover:text-cyberCyan transition-colors">Why Sentinel</a></li>
+            <li><a href="#book-pickup" class="hover:text-cyberCyan transition-colors">Book a Corporate Pickup</a></li>
+          </ul>
+        </div>
+
+        <!-- Lahore Hub Contact & Socials -->
+        <div class="md:col-span-4 min-w-0 space-y-4">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-white">Lahore Service Hub</h3>
+          <ul class="space-y-3 text-sm text-slateMuted">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-cyberCyan shrink-0 mt-0.5"></i>
+              <span>Kot Lakhpat Industrial Area, Lahore, Pakistan</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-cyberCyan shrink-0"></i>
+              <a href="mailto:security@sentinelewaste.pk" class="hover:text-white transition-colors font-mono text-xs sm:text-sm">
+                security@sentinelewaste.pk
+              </a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-cyberCyan shrink-0"></i>
+              <a href="tel:+924235900000" class="hover:text-white transition-colors font-mono text-xs sm:text-sm">
+                +92 42 3590 0000
+              </a>
+            </li>
+          </ul>
+
+          <div class="pt-2">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-slateMuted mb-2.5">Connect (@sentinelewaste.pk)</p>
+            <div class="flex items-center gap-3">
+              <a
+                href="https://instagram.com/sentinelewaste.pk"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Sentinel E-Waste Solutions on Instagram"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slateSurface border border-slate-400/15 text-slateMuted hover:text-cyberCyan hover:border-cyberCyan/40 transition-colors text-xs font-mono"
+              >
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+                <span>Instagram</span>
+              </a>
+              <a
+                href="https://facebook.com/sentinelewaste.pk"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Sentinel E-Waste Solutions on Facebook"
+                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-slateSurface border border-slate-400/15 text-slateMuted hover:text-cyberCyan hover:border-cyberCyan/40 transition-colors text-xs font-mono"
+              >
+                <i data-lucide="facebook" class="w-4 h-4"></i>
+                <span>Facebook</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateMuted">
+        <p>&copy; <span id="footer-year">2026</span> Sentinel E-Waste Solutions. All rights reserved.</p>
+        <p class="font-mono">DIN 66399 • NIST SP 800-88 • Punjab EPA Compliant</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       CONFIRMATION MODAL (BOOKING SUMMARY)
+  ========================================================== -->
+  <div
+    id="booking-modal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-panel w-full max-w-lg rounded-3xl bg-slateSurface border border-cyberCyan/35 shadow-2xl overflow-hidden transform scale-95 opacity-0">
+      <!-- Header -->
+      <div class="px-6 py-5 bg-[#0B192C] border-b border-slate-400/15 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-ecoGreen/15 border border-ecoGreen/40 flex items-center justify-center">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-ecoGreen"></i>
+          </div>
+          <div>
+            <h3 id="modal-title" class="text-lg font-bold text-white">Corporate Pickup Scheduled</h3>
+            <p class="text-xs text-slateMuted">Dispatch confirmation logged with Lahore Hub</p>
+          </div>
+        </div>
+        <button
+          id="modal-close-x"
+          type="button"
+          aria-label="Close confirmation modal"
+          class="p-2 rounded-lg text-slateMuted hover:text-white hover:bg-slateSurface transition-colors"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="p-6 space-y-5">
+        <!-- Reference Code Box -->
+        <div class="p-4 rounded-2xl bg-[#0B192C] border border-cyberCyan/30 flex items-center justify-between gap-3">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-wider text-slateMuted">Pickup Reference Code</p>
+            <p id="modal-ref-code" class="font-mono text-2xl font-extrabold text-cyberCyan tracking-wider mt-0.5">
+              SNT-LHR-8492
+            </p>
+          </div>
+          <button
+            id="copy-ref-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slateSurface border border-slate-400/20 text-xs font-mono text-white hover:border-cyberCyan/50 transition-colors"
+          >
+            <i data-lucide="copy" class="w-3.5 h-3.5 text-cyberCyan"></i>
+            <span id="copy-ref-label">Copy</span>
+          </button>
+        </div>
+
+        <!-- Booking Summary Grid -->
+        <div class="space-y-2.5 text-sm">
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Company</span>
+            <span id="summary-company" class="font-semibold text-white text-right"></span>
+          </div>
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Contact</span>
+            <span id="summary-contact" class="font-medium text-white text-right"></span>
+          </div>
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Email &amp; Phone</span>
+            <span id="summary-comms" class="font-mono text-xs text-slate-200 text-right"></span>
+          </div>
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Lahore Hub</span>
+            <span id="summary-hub" class="font-semibold text-cyberCyan text-right"></span>
+          </div>
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Estimated Volume</span>
+            <span id="summary-drives" class="font-mono font-semibold text-white text-right"></span>
+          </div>
+          <div class="flex justify-between gap-4 py-1.5 border-b border-slate-400/10">
+            <span class="text-slateMuted">Estimated Net Cost</span>
+            <span id="summary-estimate" class="font-mono text-xs text-ecoGreen font-semibold text-right"></span>
+          </div>
+          <div class="pt-1">
+            <span class="text-slateMuted block mb-1.5">Requested Services</span>
+            <div id="summary-services" class="flex flex-wrap gap-1.5"></div>
+          </div>
+        </div>
+
+        <button
+          id="modal-done-btn"
+          type="button"
+          class="w-full py-3.5 rounded-xl bg-cyberCyan text-navy font-bold text-sm hover:bg-cyan-300 transition-colors"
+        >
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
